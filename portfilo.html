@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vedant Jadhav | Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#020617;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:18px;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+/* Hero */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:100px 80px;
+flex-wrap:wrap;
+}
+
+.hero-text h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.hero-text span{
+color:#38bdf8;
+}
+
+.hero-text p{
+font-size:18px;
+margin-top:10px;
+color:#cbd5f5;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:#38bdf8;
+color:black;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+}
+
+.hero img{
+width:250px;
+border-radius:50%;
+border:5px solid #38bdf8;
+}
+
+/* About */
+
+.about{
+padding:80px;
+text-align:center;
+}
+
+.about h2{
+font-size:32px;
+color:#38bdf8;
+margin-bottom:20px;
+}
+
+.about p{
+max-width:700px;
+margin:auto;
+line-height:1.6;
+color:#cbd5f5;
+}
+
+/* Skills */
+
+.skills{
+padding:80px;
+background:#020617;
+text-align:center;
+}
+
+.skills h2{
+color:#38bdf8;
+margin-bottom:30px;
+}
+
+.skill-box{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.skill{
+padding:15px 25px;
+background:#0f172a;
+border-radius:8px;
+border:1px solid #38bdf8;
+transition:0.3s;
+}
+
+.skill:hover{
+background:#38bdf8;
+color:black;
+}
+
+/* Projects */
+
+.projects{
+padding:80px;
+text-align:center;
+}
+
+.projects h2{
+color:#38bdf8;
+margin-bottom:40px;
+}
+
+.project-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#020617;
+padding:25px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 20px rgba(0,0,0,0.5);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* Contact */
+
+.contact{
+padding:80px;
+background:#020617;
+text-align:center;
+}
+
+.contact h2{
+color:#38bdf8;
+margin-bottom:20px;
+}
+
+.contact input,
+.contact textarea{
+width:80%;
+max-width:500px;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+}
+
+.contact button{
+padding:12px 30px;
+background:#38bdf8;
+border:none;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+<h2>Vedant</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="hero-text">
+<h1>Hello, I'm <span>Vedant Jadhav</span></h1>
+
+<p>First Year Information Technology Student</p>
+
+<p>AISSMS Polytechnic, Pune</p>
+
+<a href="#" class="btn">My Projects</a>
+
+</div>
+
+<img src="https://via.placeholder.com/250" alt="profile">
+
+</section>
+
+
+<!-- About -->
+
+<section class="about" id="about">
+
+<h2>About Me</h2>
+
+<p>
+Hello! My name is Vedant Jadhav. I am a First Year Information Technology student at AISSMS Polytechnic Pune. 
+I am passionate about learning web development and technology. 
+Currently I am learning HTML, CSS, and programming fundamentals to build modern websites and applications.
+</p>
+
+</section>
+
+
+<!-- Skills -->
+
+<section class="skills" id="skills">
+
+<h2>I Currently Learning the Skills Like ...</h2>
+
+<div class="skill-box">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">C Programming</div>
+<div class="skill">Basic Java</div>
+<div class="skill">Problem Solving</div>
+
+</div>
+
+</section>
+
+
+<!-- Projects -->
+
+<section class="projects" id="projects">
+
+<h2>My Projects</h2>
+
+<div class="project-container">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>My personal portfolio created using HTML and CSS.</p>
+</div>
+
+<div class="card">
+<h3>College Mini Project</h3>
+<p>A simple website project created during my first year.</p>
+</div>
+
+<div class="card">
+<h3>Learning Projects</h3>
+<p>Practice projects while learning web development.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Contact -->
+
+<section class="contact" id="contact">
+
+<h2>Contact Me</h2>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea rows="5" placeholder="Your Message"></textarea><br>
+
+<button>Send Message</button>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Vedant Jadhav | AISSMS Polytechnic Pune</p>
+
+</footer>
+
+</body>
+</html>
